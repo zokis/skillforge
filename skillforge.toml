@@ -1,0 +1,63 @@
+# skillforge.toml — controls how the catalog is rendered.
+
+# Categories appear in the README and in skills/skillforge-help/refs/ in this order.
+# Each skill's frontmatter `category:` must match a slug below.
+
+[[categories]]
+slug  = "ideation"
+label = "Ideação e Design"
+blurb = "Clareza antes do gesto. Processos para transformar ruído em direção."
+
+[[categories]]
+slug  = "engineering"
+label = "Engenharia e Rigor"
+blurb = "Onde o código encontra o mundo. Testes, revisões e automação técnica."
+
+[[categories]]
+slug  = "analysis"
+label = "Pensamento Crítico"
+blurb = "Desconfie. Depois valide. Avaliação de evidências e rigor científico."
+
+[[categories]]
+slug  = "creative"
+label = "Estética e Arte"
+blurb = "Personalidade e algoritmos. Design inesquecível e arte generativa."
+
+[[categories]]
+slug  = "communication"
+label = "Comunicação e Chat"
+blurb = "Protocolos de interação. Menos tokens, mais sinal."
+
+[[categories]]
+slug  = "automation"
+label = "Automação e DevOps"
+blurb = "Automação pragmática. Scripts e ferramentas que eliminam o trabalho repetitivo."
+
+[[categories]]
+slug  = "product"
+label = "Visão de Produto"
+blurb = "Alinhando tecnologia com a necessidade real do usuário."
+
+[[categories]]
+slug  = "personal"
+label = "Sistema Pessoal"
+blurb = "O sistema operacional individual. Hábitos, aprendizado e organização."
+
+[[categories]]
+slug  = "library"
+label = "Tech Stack"
+blurb = "Notas e segredos sobre as bibliotecas e frameworks que eu utilizo."
+
+[[categories]]
+slug  = "meta"
+label = "Manual do Repositório"
+blurb = "Skills para gerenciar este próprio catálogo."
+
+[[categories]]
+slug  = "knowledge"
+label = "Base de Conhecimento"
+blurb = "Conhecimento de domínio, regras de negócio e conceitos gerais."
+
+# Persona auto-injection: slug → skill directory name.
+[personas]
+curator = "persona-curator"
